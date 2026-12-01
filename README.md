@@ -197,6 +197,7 @@ All my leetcode questions are here.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/Devanshgulia/Leetcode/tree/main/0002-add-two-numbers/) | Medium |
+| [0263-ugly-number](https://github.com/Devanshgulia/Leetcode/tree/main/0263-ugly-number/) | Easy |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Devanshgulia/Leetcode/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Devanshgulia/Leetcode/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [2409-count-days-spent-together](https://github.com/Devanshgulia/Leetcode/tree/main/2409-count-days-spent-together/) | Easy |
